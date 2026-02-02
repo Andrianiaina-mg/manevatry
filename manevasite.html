@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maneva Forest - Community Managed Forest</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Language Selector -->
+    <div class="language-selector">
+        <button class="lang-btn active" data-lang="en">
+            <i class="fas fa-globe"></i> English
+        </button>
+        <button class="lang-btn" data-lang="fr">
+            <i class="fas fa-globe"></i> Français
+        </button>
+        <button class="lang-btn" data-lang="mg">
+            <i class="fas fa-globe"></i> Malagasy
+        </button>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-tree"></i>
+                <span class="site-title" data-key="siteTitle">Maneva Forest</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" data-key="navHome">Home</a></li>
+                <li><a href="#about" data-key="navAbout">About</a></li>
+                <li><a href="#ecotourism" data-key="navEco">Ecotourism</a></li>
+                <li><a href="#conservation" data-key="navConservation">Conservation</a></li>
+                <li><a href="#community" data-key="navCommunity">Community</a></li>
+                <li><a href="#contact" data-key="navContact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 data-key="heroTitle">Maneva Community Forest</h1>
+            <p data-key="heroSubtitle">Preserving biodiversity through community management</p>
+            <a href="#about" class="cta-button" data-key="heroButton">Discover Our Mission</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 data-key="aboutTitle">About Maneva Forest</h2>
+                <div class="content-grid">
+                    <div class="content-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                    </div>
+                    <div class="content-text">
+                        <h3 data-key="aboutSubtitle">Our Community Initiative</h3>
+                        <p data-key="aboutText1">Maneva Forest is a community-managed conservation area where local residents actively participate in forest protection and sustainable resource management.</p>
+                        <p data-key="aboutText2">Established in 2010, our initiative combines traditional knowledge with modern conservation practices to preserve Madagascar's unique biodiversity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ecotourism Section -->
+        <section id="ecotourism" class="section bg-light">
+            <div class="container">
+                <h2 data-key="ecoTitle">Ecotourism Activities</h2>
+                <div class="cards">
+                    <div class="card">
+                        <i class="fas fa-hiking"></i>
+                        <h3 data-key="ecoHiking">Guided Hiking Tours</h3>
+                        <p data-key="ecoHikingDesc">Explore our forest trails with experienced local guides who share traditional knowledge.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-binoculars"></i>
+                        <h3 data-key="ecoWildlife">Wildlife Watching</h3>
+                        <p data-key="ecoWildlifeDesc">Observe lemurs, endemic birds, and unique flora in their natural habitat.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-home"></i>
+                        <h3 data-key="ecoHomestay">Community Homestays</h3>
+                        <p data-key="ecoHomestayDesc">Experience local culture through authentic community-based homestays.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conservation Section -->
+        <section id="conservation" class="section">
+            <div class="container">
+                <h2 data-key="conservationTitle">Conservation Projects</h2>
+                <div class="content-grid reverse">
+                    <div class="content-text">
+                        <h3 data-key="conservationSubtitle">Protecting Biodiversity</h3>
+                        <p data-key="conservationText1">Our community implements various conservation strategies including reforestation, fire prevention, and sustainable harvesting practices.</p>
+                        <p data-key="conservationText2">We work with researchers and conservation organizations to monitor wildlife populations and ecosystem health.</p>
+                        <ul class="feature-list">
+                            <li><i class="fas fa-seedling"></i> <span data-key="conservationList1">Reforestation of native species</span></li>
+                            <li><i class="fas fa-fire-extinguisher"></i> <span data-key="conservationList2">Forest fire prevention systems</span></li>
+                            <li><i class="fas fa-water"></i> <span data-key="conservationList3">Watershed protection</span></li>
+                            <li><i class="fas fa-users"></i> <span data-key="conservationList4">Community patrol teams</span></li>
+                        </ul>
+                    </div>
+                    <div class="content-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Community Section -->
+        <section id="community" class="section bg-light">
+            <div class="container">
+                <h2 data-key="communityTitle">Community Involvement</h2>
+                <div class="stats">
+                    <div class="stat">
+                        <h3 data-key="statFamilies">150+</h3>
+                        <p data-key="statFamiliesText">Families Involved</p>
+                    </div>
+                    <div class="stat">
+                        <h3 data-key="statArea">2,500</h3>
+                        <p data-key="statAreaText">Hectares Protected</p>
+                    </div>
+                    <div class="stat">
+                        <h3 data-key="statSpecies">80+</h3>
+                        <p data-key="statSpeciesText">Endemic Species</p>
+                    </div>
+                    <div class="stat">
+                        <h3 data-key="statJobs">45</h3>
+                        <p data-key="statJobsText">Jobs Created</p>
+                    </div>
+                </div>
+                <p class="community-text" data-key="communityText">The Maneva Forest management committee consists entirely of elected local representatives who make decisions about forest use, tourism activities, and benefit sharing.</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 data-key="contactTitle">Contact Us</h2>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <h3 data-key="contactSubtitle">Get in Touch</h3>
+                        <p data-key="contactText">Interested in visiting or supporting our community forest?</p>
+                        <div class="contact-details">
+                            <p><i class="fas fa-map-marker-alt"></i> <span data-key="contactAddress">Maneva Forest, Madagascar</span></p>
+                            <p><i class="fas fa-envelope"></i> info@manevaforest.org</p>
+                            <p><i class="fas fa-phone"></i> +261 34 XX XX XXX</p>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="cta-button" data-key="contactButton">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3><i class="fas fa-tree"></i> <span class="site-title" data-key="siteTitle">Maneva Forest</span></h3>
+                <p data-key="footerText">Community-managed forest conservation for sustainable development.</p>
+            </div>
+            <div class="footer-section">
+                <h3 data-key="footerQuickLinks">Quick Links</h3>
+                <ul>
+                    <li><a href="#home" data-key="navHome">Home</a></li>
+                    <li><a href="#about" data-key="navAbout">About</a></li>
+                    <li><a href="#contact" data-key="navContact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3 data-key="footerFollow">Follow Us</h3>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> <span data-key="siteTitle">Maneva Forest</span>. <span data-key="footerRights">All rights reserved.</span></p>
+            <p data-key="footerCommunity">Managed by the Local Community</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
